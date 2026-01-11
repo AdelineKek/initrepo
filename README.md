@@ -1,2 +1,2 @@
 # initrepo
-Initial reprository
+Initial repository
